@@ -3,7 +3,7 @@
 }
 
 body {
-    background-image: url("../imagens/FundoBranco.avif");
+    background-image: url("../imagens/blocos-de-brinquedo-de-fundo-transparente-de-vetor-de-placa-de-construcao-de-plastico-branco_153563-1922.avif");
     font-family: 'Nunito', sans-serif;
 }
 
@@ -36,10 +36,10 @@ body {
 }
 .contorno {
     text-shadow:
-        -0.5px -0.5px 0 #020000ea,
-         0.5px -0.5px 0 #000000,
-        -0.5px  0.5px 0 #000000,
-         0.5px  0.5px 0 #000000;
+        -1px -1px 0 #020000ea,
+         1px -1px 0 #000000,
+        -1px  1px 0 #000000,
+         1px  1px 0 #000000;
 }
 .text-secondary{
     color: black !important;
@@ -49,6 +49,7 @@ body {
     background-color: #9e9e9e;
     border-radius: 10px;
     margin-bottom: 30px;
+    margin-top: 5px;
     
 }
 
