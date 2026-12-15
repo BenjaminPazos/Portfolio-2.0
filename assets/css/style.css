@@ -3,10 +3,22 @@
 }
 
 body {
-    background-image: url("../imagens/blocos-de-brinquedo-de-fundo-transparente-de-vetor-de-placa-de-construcao-de-plastico-branco_153563-1922.avif");
     font-family: 'Nunito', sans-serif;
 }
+[data-bs-theme="light"] body {
+    background-image: url("../imagens/blocos-de-brinquedo-de-fundo-transparente-de-vetor-de-placa-de-construcao-de-plastico-branco_153563-1922.avif");
+}
 
+[data-bs-theme="dark"] body {
+    background-image: url("../imagens/Design\ sem\ nome.png");
+}
+[data-bs-theme="light"] .navbar {
+    background-color: white !important;
+}
+
+[data-bs-theme="dark"] .navbar {
+    background-color: #212529 !important;
+}
 :root {
     --bs-primary: #DA291C;
     --bs-primary-rgb: 218, 41, 28;
@@ -31,33 +43,110 @@ body {
     --bs-btn-active-bg: #DA291C;
     --bs-btn-active-border-color: #DA291C;
 }
+
+
+
 .text-info {
     color: #FFD500 !important;
 }
+
 .contorno {
     text-shadow:
         -1px -1px 0 #020000ea,
-         1px -1px 0 #000000,
-        -1px  1px 0 #000000,
-         1px  1px 0 #000000;
+        1px -1px 0 #000000,
+        -1px 1px 0 #000000,
+        1px 1px 0 #000000;
 }
-.text-secondary{
+
+[data-bs-theme="light"] .text-secondary {
     color: black !important;
 }
+
+[data-bs-theme="dark"] .text-secondary {
+    color: white !important;
+}
+
 .progress {
-    height: 20px; 
+    height: 20px;
     background-color: #9e9e9e;
     border-radius: 10px;
     margin-bottom: 30px;
     margin-top: 5px;
-    
+
 }
 
 .progress-bar {
-    background-color: #DA291C; 
+    background-color: #DA291C;
     border-radius: 10px;
 }
+
 .grande {
     font-size: 40px;
 
+}
+
+.containerColorido .card-body {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTKYkXDMaPLZbkst0RGFDP6LoDapx5etmd-H06tp85rg&s=10");
+    border-radius: 0 0 10px 10px;
+}
+
+.containerColorido .card {
+    border-radius: 10px
+}
+
+.containerColorido .card-text {
+    color: aliceblue;
+
+}
+
+.meuCarrosel {
+    width: 80%;
+    height: 30%;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.meuCarrosel img {
+    border-radius: 10px;
+}
+
+.hoverEfeito {
+    transition: transform 0.3s ease;
+}
+
+.hoverEfeito:hover {
+    transform: translateY(-5px);
+}
+
+
+
+
+
+.footerPortfolio {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq6AK8rfQ_DjDT7OFYGBllX8j7K8wbUijBYOv28e19TA&s=10");
+    color: white;
+    overflow: hidden;
+}
+
+.footerPortfolio marquee {
+    background-color: #DA291C;
+    padding: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.footerPortfolio a {
+    color: #FFD500;
+    font-size: 28px;
+    transition: 0.3s;
+}
+
+.footerPortfolio a:hover {
+    transform: scale(1.2);
+}
+
+.footerPortfolio hr {
+    border: solid 2px;
+    border-color: #FFD500;
 }
